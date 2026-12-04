@@ -146,3 +146,7 @@ El sistema modela una estructura de datos relacional para la gestión operativa 
 
 
 * Una recompensa específica puede ser seleccionada o adjudicada en múltiples aportes realizados por diferentes mecenas, quedando cada aporte vinculado a la recompensa elegida.
+
+
+
+<img width="960" height="1280" alt="19" src="https://github.com/user-attachments/assets/2edc313a-5c71-498a-b024-ade6cd3565b4" />
